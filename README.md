@@ -138,7 +138,7 @@ This sections gives an idea about the core concepts behind Agentic AI and how in
 
 ### 🔌 5) Model Context Protocol
 
-This section shows the connecting medium between a client and tools / services, with the help of Model Context Protocol, or MCP for short. This helps to ease the Generative AI applications, with no changes to the existing code the user created. The resources have been given by Udemy's [Complete MCP Bootcamp: Build Next-Gen AI Agents with MCP](https://www.udemy.com/course/complete-mcp-bootcamp-build-next-gen-ai-agents-with-mcp/?couponCode=MT261228G1) course by Krish Naik. 
+This section shows the connecting medium between a client and tools / services, with the help of Model Context Protocol, or MCP for short. The resources have been given by Udemy's [Complete MCP Bootcamp: Build Next-Gen AI Agents with MCP](https://www.udemy.com/course/complete-mcp-bootcamp-build-next-gen-ai-agents-with-mcp/?couponCode=MT261228G1) course by Krish Naik. 
 
 | <div align="center">⚡Project / 📂 Concept<img width="175" height="1"/></div> | <div align="center">💡 Description<img width="600" height="1"/></div> |
 | :--- | :--- |
