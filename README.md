@@ -136,6 +136,8 @@ This sections gives an idea about the core concepts behind Agentic AI and how in
 | **🕸️ Web Chatbot Project** | Implemented an Agentic Chatbot project with web functionaility using Langgraph. <br><sub>*Tech:* <kbd>streamlit</kbd> <kbd>GroqLLM</kbd> <kbd>StateGraph</kbd> <kbd>TavilySearchResults</kbd> </sub>|
 | **⛑️ Agentic AI News Project** | Implemented an AI News Summarizer agent with langgraph. <br><sub>*Tech:* <kbd>streamlit</kbd> <kbd>GroqLLM</kbd> <kbd>StateGraph</kbd> <kbd>TavilySearchResults</kbd> <kbd>TavilyClient</kbd> </sub>|
 
+---
+
 ### 🔌 5) Model Context Protocol
 
 This section shows one of the best connecting mediums between a client and tools / services, with the help of Model Context Protocol, or MCP for short. The resources have been given by Udemy's [Complete MCP Bootcamp: Build Next-Gen AI Agents with MCP](https://www.udemy.com/course/complete-mcp-bootcamp-build-next-gen-ai-agents-with-mcp/?couponCode=MT261228G1) course by Krish Naik. 
