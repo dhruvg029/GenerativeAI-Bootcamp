@@ -1,0 +1,1 @@
+"I successfully connected MCP with Google Gemini API" 
