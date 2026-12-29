@@ -10,7 +10,7 @@ Creating own MCP servers to connect with different IDEs.
 
 - **MCP Connection with Gemini API:** You can create an MCP client and connect with an MCP server using Google Gemini LLM models. You can run `[uv run client.py ../../servers/terminal_server/main.py]` in the mcp-client directory, and run the query: `Can you create a file called mcp_client.txt and add the text "I successfully connected MCP with Google Gemini API" to this file?`. You will see the output.
 
-- **MCP with Docker:** Create a dockerfile and run `docker build -t <docker_image_name> .` in the `4-Docker-MCP-Server/terminal_server` directory (wherever your MCP server code is present). Then you can run the server after updating the claude desktop json file with this below config. `Just change the workspace directory`.
+- **MCP with Docker:** Create a dockerfile and run `docker build -t <docker_image_name> .` in the `4-Docker-MCP-Server/terminal_server` directory (wherever your MCP server code is present). Then you can run the server after updating the claude desktop json file with this below config. `Just change the workspace directory`. After running, you can just type `"Can you create a file called docker_mcp_testing.txt and add the text "Hello! My name is Dhruv Gupta 🙂" to this file?"` in claude and will run!
 ```
 "terminal_server": {
       "command": "docker",
@@ -26,4 +26,4 @@ Creating own MCP servers to connect with different IDEs.
       ]
     }
 ```
-After running, you can just type `"Can you create a file called docker_mcp_testing.txt and add the text "Hello! My name is Dhruv Gupta 🙂" to this file?"` in claude and will run!
+- **MCP with Langchain MCP Adapters:** Make sure you are using the `mcp<2` version for `langchain_mcp_adapters` library to work succesfully! After creating the MCP client, run the command `uv run langchain_mcp_client.py ../../servers/terminal_server/main.py` to connect with your same MCP server. The server will ask for queries to run!!
