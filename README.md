@@ -147,3 +147,4 @@ This section shows one of the best connecting mediums between a client and tools
 | **🖥️ Claude Desktop** | [Reference:](https://github.com/modelcontextprotocol/servers?tab=readme-ov-file) To connect different MCP servers with Claude. <br><sub>*Tech:* <kbd>claude</kbd> <kbd>.mcpb files</kbd> <kbd>plugins and connectors</kbd> </sub>|
 | **🫂 Create an MCP server** | Updating the Claude configuration to interact with custom MCP servers. <br><sub>*Tech:* <kbd>MCPServer</kbd> <kbd>@mcp.tool()</kbd> <kbd>subprocess</kbd> </sub>|
 | **🔫 Connect an MCP server** | Connect a custom MCP server in Cursor IDE. <br><sub>*Tech:* <kbd>MCPServer</kbd> <kbd>@mcp.tool()</kbd> <kbd>subprocess</kbd> <kbd>mcp.json</kbd> </sub>|
+| **🖤 LLM + MCP Client & Server** | Create an MCP Client and run an MCP server inside it. <br><sub>*Tech:* <kbd>AsyncExitStack</kbd> <kbd>google.genai</kbd> <kbd>StdioServerParameters</kbd> <kbd>stdio_client</kbd> </sub>|
