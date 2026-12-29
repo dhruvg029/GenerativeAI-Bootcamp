@@ -27,3 +27,6 @@ Creating own MCP servers to connect with different IDEs.
     }
 ```
 - **MCP with Langchain MCP Adapters:** Make sure you are using the `mcp<2` version for `langchain_mcp_adapters` library to work succesfully! After creating the MCP client, run the command `uv run langchain_mcp_client.py ../../servers/terminal_server/main.py` to connect with your same MCP server. The server will ask for queries to run!!
+<div align = "center">
+ <img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/9edcc0aa-6b92-4609-917d-ec8429c94d55" />
+</div>
