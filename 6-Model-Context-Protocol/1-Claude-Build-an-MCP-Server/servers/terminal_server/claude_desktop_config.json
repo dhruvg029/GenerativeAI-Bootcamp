@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "terminal": {
+      "command": "C:\\Users\\dhruv\\.local\\bin\\uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "D:\\Udemy Material\\Generative AI\\6-Model-Context-Protocol\\1-Claude-Build-an-MCP-Server\\servers\\terminal_server\\main.py"
+      ]
+    }
+  }
+}
