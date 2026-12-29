@@ -148,3 +148,4 @@ This section shows one of the best connecting mediums between a client and tools
 | **🫂 Create an MCP server** | Updating the Claude configuration to interact with custom MCP servers. <br><sub>*Tech:* <kbd>MCPServer</kbd> <kbd>@mcp.tool()</kbd> <kbd>subprocess</kbd> </sub>|
 | **🔫 Connect an MCP server** | Connect a custom MCP server in Cursor IDE. <br><sub>*Tech:* <kbd>MCPServer</kbd> <kbd>@mcp.tool()</kbd> <kbd>subprocess</kbd> <kbd>mcp.json</kbd> </sub>|
 | **🖤 LLM + MCP Client & Server** | Create an MCP Client and run an MCP server inside it. <br><sub>*Tech:* <kbd>AsyncExitStack</kbd> <kbd>google.genai</kbd> <kbd>StdioServerParameters</kbd> <kbd>stdio_client</kbd> </sub>|
+| **😱 Docker with MCP** | Run an MCP Server through Docker containers. <br><sub>*Tech:* <kbd>Docker</kbd> <kbd>dockerfile</kbd> <kbd>claude</kbd> <kbd>MCP configuration</kbd> </sub>|
