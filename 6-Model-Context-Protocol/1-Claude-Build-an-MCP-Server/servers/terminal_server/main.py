@@ -1,9 +1,12 @@
 import os 
 import subprocess 
-from mcp.server.mcpserver import MCPServer 
-
+from mcp.server.fastmcp import FastMCP 
+## For newer MCP packages, this library helps
+## from mcp.server.mcpserver import MCPServer
+ 
 ## Initialize MCPServer
 mcp = MCPServer("terminal")
+## mcp = FastMCP("terminal")
 
 ## Define the default workspace
 DEFAULT_WORKSPACE = "D:/Udemy Material/Generative AI/6-Model-Context-Protocol/1-Build-an-MCP-Server/workspace"
