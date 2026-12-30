@@ -45,3 +45,5 @@ To enable multiple server support, `config.json` must be created where you put y
 <div align = "center">
 <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/23d0d282-1812-44fe-8971-7e780e21b65b" />
 </div>
+
+You can also deploy with in an EC2 instance in AWS. Just install docker in the EC2 CLI and build docker image in the environment itself.
