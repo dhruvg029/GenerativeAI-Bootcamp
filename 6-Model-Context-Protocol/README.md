@@ -30,3 +30,8 @@ Creating own MCP servers to connect with different IDEs.
 <div align = "center">
  <img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/9edcc0aa-6b92-4609-917d-ec8429c94d55" />
 </div>
+
+To enable multiple server support, `config.json` must be created where you put your MCP Servers configuration and can be used for MCP client. A list of MCP servers can be referred from [here](https://github.com/modelcontextprotocol/servers/tree/main). Create a docker image of whatever server you wanna use. In this case, "Fetch MCP server" is used, alongside the previously made image `terminal_server_docker`.
+<div align = "center">
+ <img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/dd6d986f-8806-4d68-bbf5-e91f317deaf8" />
+</div>
