@@ -150,3 +150,4 @@ This section shows one of the best connecting mediums between a client and tools
 | **🖤 LLM + MCP Client & Server** | Create an MCP Client and run an MCP server inside it. <br><sub>*Tech:* <kbd>AsyncExitStack</kbd> <kbd>google.genai</kbd> <kbd>StdioServerParameters</kbd> <kbd>stdio_client</kbd> </sub>|
 | **😱 Docker with MCP** | Run an MCP Server through Docker containers. <br><sub>*Tech:* <kbd>Docker</kbd> <kbd>dockerfile</kbd> <kbd>claude</kbd> <kbd>MCP configuration</kbd> </sub>|
 | **🥸 Langchain MCP Adapters** | Load the available MCP tools through Langchain adapters. <br><sub>*Tech:* <kbd>ChatGoogleGenerativeAI</kbd> <kbd>load_mcp_tools</kbd> <kbd>create_react_agent</kbd> <kbd>ClientSession</kbd> </sub>|
+| **🧶 MCP Server with SSE** | When you wish to connect a remote MCP server locally. <br><sub>*Tech:* <kbd>SseServerTransport</kbd> <kbd>sse_client</kbd> <kbd>ClientSession</kbd> </sub>|
