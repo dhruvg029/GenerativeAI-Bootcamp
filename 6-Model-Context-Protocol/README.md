@@ -8,7 +8,7 @@ Creating own MCP servers to connect with different IDEs.
 
 - **Cursor IDE:** Now it is called Grok Build, but you can go to `File >> Preferences >> Grok Build Settings >> Customize >> Add a local MCP server` to add your custom servers. Then restart the application and you can chat with the server. 
 
-- **MCP Connection with Gemini API:** You can create an MCP client and connect with an MCP server using Google Gemini LLM models. You can run `[uv run client.py ../../servers/terminal_server/main.py]` in the mcp-client directory, and run the query: `Can you create a file called mcp_client.txt and add the text "I successfully connected MCP with Google Gemini API" to this file?`. You will see the output.
+- **MCP Connection with Gemini API:** You can create an MCP client and connect with an MCP server using Google Gemini LLM models. You can run `[uv run client.py ../../servers/terminal_server/main.py]` in the mcp-client directory, and run the query: `Can you create a file called mcp_client.txt and add the text "I successfully connected MCP with Google Gemini API" to this file?`.
 
 - **MCP with Docker:** Create a dockerfile and run `docker build -t <docker_image_name> .` in the `4-Docker-MCP-Server/terminal_server` directory (wherever your MCP server code is present). Then you can run the server after updating the claude desktop json file with this below config. `Just change the workspace directory`. After running, you can just type `"Can you create a file called docker_mcp_testing.txt and add the text "Hello! My name is Dhruv Gupta 🙂" to this file?"` in claude and will run!
 ```
