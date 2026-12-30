@@ -1,0 +1,11 @@
+google-genai
+google-generativeai
+langchain
+langchain-google-genai
+langchain-mcp-adapters
+langgraph
+mcp==1.30.0
+nest-asyncio
+pillow
+python-dotenv
+streamlit
