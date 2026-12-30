@@ -1,0 +1,17 @@
+Generative Artificial Intelligence (GenAI) Summary
+
+Generative artificial intelligence is a subfield of artificial intelligence that focuses on using generative models to create various forms of digital content, including text, images, videos, audio, and computer code. These models learn patterns and structures from large amounts of training data using machine learning techniques—particularly deep neural networks and transformer architectures—and generate new data based on user inputs, such as natural language prompts.
+
+Key Applications:
+- Chatbots (e.g., ChatGPT, Claude, Google Gemini, DeepSeek)
+- Text-to-Image models (e.g., Midjourney, DALL-E, Stable Diffusion)
+- Text-to-Speech and Text-to-Music tools (e.g., ElevenLabs, Suno)
+- Text-to-Video models (e.g., Sora)
+- Machine translation tools
+
+Main Concerns & Challenges:
+- Generation of inaccuracies or "hallucinations"
+- Potential displacement of human labor and creation of low-quality content ("AI slop")
+- Misuse in cybercrime, deepfakes, and spreading misinformation
+- Intellectual property and copyright issues surrounding training data
+- Significant environmental impacts, including high energy consumption, water usage, and carbon footprint of data centers.
